@@ -1,5 +1,6 @@
 name: Publish Sundial downloads
 on:
+  workflow_dispatch:
   push:
     branches: ['releases/**']
 permissions:
